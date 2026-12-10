@@ -5,11 +5,6 @@ eyebrow: Essays & field notes
 heading: Welcome to my digital garden.
 intro: Thoughts from a philosopher and horticulturalist
 recent: 4
-plate:
-  name: fern
-  number: I
-  latin: Polypodium vulgare
-  common: Common polypody
 feature:
   eyebrow: From the garden
   heading: Every plate here is drawn by hand, from a plant that grew nearby.
