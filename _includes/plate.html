@@ -1,0 +1,30 @@
+{%- comment -%}
+  A herbarium plate: a drawing in a framed figure with a caption.
+
+  Usage: include plate.html name="fern" number="I" latin="Polypodium vulgare" common="Common polypody"
+
+  name      an SVG in _includes/plates/ (fern, umbel, plantain, or your own)
+  image     OR a path to an image file, e.g. /assets/plates/oak.png
+  alt       alt text when using image
+  number    plate number, shown as "Pl. I"
+  latin     scientific name, set in italics
+  common    common name
+  size      "small" | "wide" (optional)
+  decorative="true" hides the drawing from assistive technology
+{%- endcomment -%}
+<figure class="plate{% if include.size %} plate--{{ include.size }}{% endif %}">
+  <div class="plate__drawing"{% if include.decorative %} aria-hidden="true"{% endif %}>
+    {%- if include.image %}
+    <img src="{{ include.image | relative_url }}" alt="{{ include.alt | default: include.latin }}" loading="lazy">
+    {%- elsif include.name %}
+    {% include plates/{{ include.name }}.svg %}
+    {%- endif %}
+  </div>
+  {%- if include.number or include.latin or include.common %}
+  <figcaption>
+    {%- if include.number %}<span>Pl. {{ include.number }}</span>{% endif %}
+    {%- if include.latin %}<i lang="la">{{ include.latin }}</i>{% endif %}
+    {%- if include.common %}<span>{{ include.common }}</span>{% endif %}
+  </figcaption>
+  {%- endif %}
+</figure>

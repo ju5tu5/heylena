@@ -1,0 +1,43 @@
+---
+layout: default
+---
+{%- assign writing_url = site.herbarium.writing_url | default: '/writing/' -%}
+{%- assign wpm = site.herbarium.words_per_minute | default: 220 -%}
+{%- assign minutes = content | number_of_words | divided_by: wpm | at_least: 1 -%}
+<main id="main">
+  <article class="post">
+    <header class="post-header wrap">
+      {%- if page.kind or page.tags.size > 0 %}
+      <p class="eyebrow">{{ page.kind }}{% if page.kind and page.tags.size > 0 %} · {% endif %}{{ page.tags | join: " &amp; " }}</p>
+      {%- endif %}
+      <h1 class="display display--post">{{ page.title }}</h1>
+      {%- if page.description %}<p class="post-header__dek">{{ page.description }}</p>{% endif %}
+      <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time> · {{ minutes }} minute read</p>
+    </header>
+
+    {%- if page.plate %}
+    <div class="post-plate wrap">
+      {% include plate.html name=page.plate.name image=page.plate.image alt=page.plate.alt number=page.plate.number latin=page.plate.latin common=page.plate.common size="wide" %}
+    </div>
+    {%- endif %}
+
+    <div class="wrap">
+      <div class="prose post-body{% if page.drop_cap == false %} post-body--plain{% endif %}">
+        {{ content }}
+      </div>
+    </div>
+
+    <footer class="wrap">
+      <nav class="post-nav" aria-label="More writing">
+        {%- if page.previous %}
+        <a href="{{ page.previous.url | relative_url }}" rel="prev"><span>Previous</span>{{ page.previous.title }}</a>
+        {%- else %}
+        <a href="{{ writing_url | relative_url }}"><span>Archive</span>All writing</a>
+        {%- endif %}
+        {%- if page.next %}
+        <a href="{{ page.next.url | relative_url }}" rel="next"><span>Next</span>{{ page.next.title }}</a>
+        {%- endif %}
+      </nav>
+    </footer>
+  </article>
+</main>

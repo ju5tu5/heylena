@@ -1,0 +1,77 @@
+# ---------------------------------------------------------------
+#  Site settings
+# ---------------------------------------------------------------
+title: Heylena
+description: >-
+  Essays and field notes on soil, care, and the things that grow slowly.
+author: Helena Zwaan
+lang: en
+
+# For GitHub Pages: https://YOUR-USERNAME.github.io
+url: 'https://heylena.nl'
+# Leave empty for a user site (YOUR-USERNAME.github.io).
+# For a project site (YOUR-USERNAME.github.io/REPO), set to "/REPO".
+baseurl: ''
+
+# Uncomment when using this repo as a remote theme instead of copying it:
+# remote_theme: YOUR-USERNAME/jekyll-theme-herbarium
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  footnote_backlink: '↩'
+
+permalink: /writing/:year/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  # - jekyll-remote-theme   # only with remote_theme
+
+defaults:
+  - scope: { path: '', type: posts }
+    values:
+      layout: post
+  - scope: { path: '' }
+    values:
+      layout: page
+
+# ---------------------------------------------------------------
+#  Navigation: shown in the header, in this order
+# ---------------------------------------------------------------
+navigation:
+  - title: Writing
+    url: /writing/
+  - title: Topics
+    url: /topics/
+  - title: Plates
+    url: /plates/
+  - title: About
+    url: /about/
+
+# ---------------------------------------------------------------
+#  Theme options
+# ---------------------------------------------------------------
+herbarium:
+  accent: '#3F6147' # links, eyebrows, drop caps (light mode)
+  accent_dark: '#9CC2A3' # the same, in dark mode
+  writing_url: /writing/ # the archive page; marks "Writing" as current on posts
+  words_per_minute: 220
+  footer_text: >-
+    Written and drawn by hand, slowly.
+    The rest of the garden grows at [ju5tu5.nl](https://ju5tu5.nl).
+  footer_links:
+    - title: RSS feed
+      url: /feed.xml
+    - title: Contact
+      url: mailto:YOU@EXAMPLE.COM
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - '*.gemspec'
+  - vendor
+  - .bundle

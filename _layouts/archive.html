@@ -1,0 +1,47 @@
+---
+layout: default
+---
+{%- assign tags = site.tags | sort -%}
+<main id="main" class="wrap archive">
+  <header class="page-intro">
+    <div class="page-intro__text">
+      {%- if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1 class="display">{{ page.title }}</h1>
+      {%- if page.intro %}<p class="lede">{{ page.intro }}</p>{% endif %}
+    </div>
+    {%- if page.plate %}
+    <div class="page-intro__plate">
+      {% include plate.html name=page.plate.name image=page.plate.image alt=page.plate.alt decorative=true %}
+    </div>
+    {%- endif %}
+  </header>
+
+  {%- if tags.size > 0 %}
+  <nav class="chips" aria-label="Topics">
+    <ul>
+      <li><a href="{{ page.url | relative_url }}" aria-current="page">All</a></li>
+      {%- for tag in tags %}
+      <li><a href="{{ '/topics/' | relative_url }}#{{ tag[0] | slugify }}">{{ tag[0] }}</a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  {%- endif %}
+
+  {{ content }}
+
+  {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {%- for year in years %}
+  <section class="year" aria-labelledby="y{{ year.name }}">
+    <h2 id="y{{ year.name }}">{{ year.name }}</h2>
+    <ol class="index-list">
+      {%- for post in year.items %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {%- if post.kind %}<span class="index-list__kind">{{ post.kind }}</span>{% endif %}
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d" }}</time>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</main>

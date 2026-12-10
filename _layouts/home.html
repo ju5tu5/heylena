@@ -1,0 +1,53 @@
+---
+layout: default
+---
+{%- assign writing_url = site.herbarium.writing_url | default: '/writing/' -%}
+{%- assign latest = site.posts.first -%}
+<main id="main">
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero__text">
+      {%- if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1 id="hero-title" class="display">{{ page.heading | default: site.title }}</h1>
+      <p class="lede">{{ page.intro | default: site.description }}</p>
+      <p class="actions">
+        {%- if latest %}<a class="button" href="{{ latest.url | relative_url }}">Read the latest essay</a>{% endif %}
+        <a href="{{ writing_url | relative_url }}">Browse all writing</a>
+      </p>
+    </div>
+    {%- if page.plate %}
+    {% include plate.html name=page.plate.name image=page.plate.image alt=page.plate.alt number=page.plate.number latin=page.plate.latin common=page.plate.common %}
+    {%- endif %}
+  </section>
+
+  {%- if site.posts.size > 0 %}
+  <section class="recent wrap" aria-labelledby="recent-title">
+    <div class="section-head">
+      <h2 id="recent-title">Recent writing</h2>
+      <a href="{{ writing_url | relative_url }}">All writing</a>
+    </div>
+    {% include post-list.html posts=site.posts limit=page.recent %}
+  </section>
+  {%- endif %}
+
+  {%- assign f = page.feature %}
+  {%- if f %}
+  <section class="feature" aria-labelledby="feature-title">
+    <div class="wrap feature__inner">
+      {%- if f.plate %}
+      {% include plate.html name=f.plate.name image=f.plate.image alt=f.plate.alt number=f.plate.number latin=f.plate.latin common=f.plate.common %}
+      {%- endif %}
+      <div class="feature__text">
+        {%- if f.eyebrow %}<p class="eyebrow">{{ f.eyebrow }}</p>{% endif %}
+        <h2 id="feature-title" class="display display--small">{{ f.heading }}</h2>
+        {%- if f.text %}<div class="lede">{{ f.text | markdownify }}</div>{% endif %}
+        {%- if f.link %}<p><a href="{{ f.link.url | relative_url }}">{{ f.link.title }}</a></p>{% endif %}
+      </div>
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- assign body = content | strip %}
+  {%- if body != '' %}
+  <section class="wrap prose prose--page">{{ content }}</section>
+  {%- endif %}
+</main>

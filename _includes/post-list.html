@@ -1,0 +1,17 @@
+{%- assign limit = include.limit | default: 1000 -%}
+<ol class="post-list">
+  {%- for post in include.posts limit: limit %}
+  <li>
+    <article class="post-row">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+      <div class="post-row__body">
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        {%- if post.description %}
+        <p>{{ post.description }}</p>
+        {%- endif %}
+      </div>
+      {%- if post.kind %}<span class="tag">{{ post.kind }}</span>{% endif %}
+    </article>
+  </li>
+  {%- endfor %}
+</ol>

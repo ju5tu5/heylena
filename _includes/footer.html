@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    {%- if site.herbarium.footer_text %}
+    <div class="site-footer__text">{{ site.herbarium.footer_text | markdownify }}</div>
+    {%- endif %}
+    {%- if site.herbarium.footer_links %}
+    <ul class="site-footer__links">
+      {%- for link in site.herbarium.footer_links %}
+      {%- assign first = link.url | slice: 0 %}
+      <li><a href="{% if first == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url }}{% endif %}">{{ link.title }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+</footer>

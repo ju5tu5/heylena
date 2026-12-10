@@ -1,0 +1,8 @@
+{%- comment -%}
+  A margin note. Place it inline, right after the sentence it belongs to:
+
+  …the plant is taking part in it.(include sidenote.html text="Your note, *markdown* allowed.")
+  (wrap the include in the usual curly-brace-percent tag delimiters)
+
+  Wide screens: floats into the right margin. Narrow screens: sits under the line.
+{%- endcomment -%}<small class="sidenote" role="note">{{ include.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</small>

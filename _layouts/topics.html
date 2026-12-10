@@ -1,0 +1,40 @@
+---
+layout: default
+---
+{%- assign tags = site.tags | sort -%}
+<main id="main" class="wrap archive">
+  <header class="page-intro">
+    <div class="page-intro__text">
+      {%- if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1 class="display">{{ page.title }}</h1>
+      {%- if page.intro %}<p class="lede">{{ page.intro }}</p>{% endif %}
+    </div>
+  </header>
+
+  {%- if tags.size > 0 %}
+  <nav class="chips" aria-label="Jump to a topic">
+    <ul>
+      {%- for tag in tags %}
+      <li><a href="#{{ tag[0] | slugify }}">{{ tag[0] }} <span class="chips__count">{{ tag[1].size }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  {%- endif %}
+
+  {{ content }}
+
+  {%- for tag in tags %}
+  <section class="year" id="{{ tag[0] | slugify }}" aria-labelledby="t-{{ tag[0] | slugify }}">
+    <h2 id="t-{{ tag[0] | slugify }}">{{ tag[0] }}</h2>
+    <ol class="index-list">
+      {%- for post in tag[1] %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        {%- if post.kind %}<span class="index-list__kind">{{ post.kind }}</span>{% endif %}
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</main>
