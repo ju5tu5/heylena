@@ -11,12 +11,11 @@ plate:
   latin: Tulipa gesneriana
   common: Garden Tulip
 feature:
-  eyebrow: From the garden
+  eyebrow: Teachings from the garden
   heading: Every plate here is drawn by hand, from a plant that grew nearby.
   text: >-
-    The drawings are a way of slowing down before writing: looking long enough
-    at a wild carrot to notice the single dark floret at its centre.
-    Each essay begins with one.
+    Drawing and writing are ways of slowing down: looking long enough
+    and start to notice.
   link:
     title: See all plates
     url: /plates/
