@@ -3,8 +3,7 @@ layout: home
 title: Home
 eyebrow: Essays & field notes
 heading: Welcome to my digital garden.
-intro: >-
-  Thoughts from a philosopher and horticulturalist
+intro: Thoughts from a philosopher and horticulturalist
 recent: 4
 plate:
   name: fern
