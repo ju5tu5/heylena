@@ -13,9 +13,7 @@ plate:
 feature:
   eyebrow: Teachings from the garden
   heading: Every plate here is drawn by hand, from a plant that grew nearby.
-  text: >-
-    Drawing and writing are ways of slowing down: looking long enough
-    and start to notice.
+  text: Drawing and writing are ways of slowing down: looking long enough and start to notice.
   link:
     title: See all plates
     url: /plates/
