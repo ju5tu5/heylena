@@ -54,9 +54,7 @@ herbarium:
   accent_dark: '#9CC2A3' # the same, in dark mode
   writing_url: /writing/ # the archive page; marks "Writing" as current on posts
   words_per_minute: 220
-  footer_text: >-
-    Written and drawn by hand, slowly.
-    The rest of the garden grows at [heylena.nl](https://heylena.nl).
+  footer_text: Written and drawn by hand, slowly...
   footer_links:
     - title: RSS feed
       url: /feed.xml
