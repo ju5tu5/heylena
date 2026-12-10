@@ -2,13 +2,13 @@
 title: About
 permalink: /about/
 eyebrow: Colophon
-intro: "From the edge where world meet"
+intro: "Written from the edge where worlds collide"
 
 ---
 
-I write from an edge where worlds meet.
+I write from an edge where worlds collide.
 
-I did not choose this edge; it found me. But it is where my thinking has taken root. Philosophy and horticulture, life and work, the field and thought: they are not separate worlds lying side by side, but intertwined like a web, like roots beneath the soil.
+I did not choose this edge. But it is where my thinking has taken root. Philosophy and horticulture, life and work, the field and thought: they are not separate worlds lying side by side, but intertwined.
 
 I don't stand fully in any of these worlds. I stand where they meet, and from that edge other perspectives arise and mix in my writing. Through writing I try to create space: space to think about things differently than they are usually thought.
 
