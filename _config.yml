@@ -6,15 +6,11 @@ description: >-
   Essays and field notes on soil, care, and the things that grow slowly.
 author: Helena Zwaan
 lang: en
-
-# For GitHub Pages: https://YOUR-USERNAME.github.io
 url: 'https://heylena.nl'
-# Leave empty for a user site (YOUR-USERNAME.github.io).
-# For a project site (YOUR-USERNAME.github.io/REPO), set to "/REPO".
 baseurl: ''
 
 # Uncomment when using this repo as a remote theme instead of copying it:
-# remote_theme: YOUR-USERNAME/jekyll-theme-herbarium
+# remote_theme: ju5tu5/jekyll-theme-herbarium
 
 markdown: kramdown
 kramdown:
@@ -45,8 +41,8 @@ navigation:
     url: /writing/
   - title: Topics
     url: /topics/
-  - title: Plates
-    url: /plates/
+  # - title: Plates
+  #   url: /plates/
   - title: About
     url: /about/
 
