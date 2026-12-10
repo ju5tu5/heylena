@@ -2,10 +2,9 @@
 layout: home
 title: Home
 eyebrow: Essays & field notes
-heading: Writing on soil, care, and the things that grow slowly.
+heading: Welcome to my digital garden.
 intro: >-
-  Essays from a philosopher, horticulturalist and teacher: on plantation logic,
-  the ethics of tending, and building a web that is for everyone.
+  Thoughts from a philosopher and horticulturalist
 recent: 4
 plate:
   name: fern
