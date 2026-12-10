@@ -3,9 +3,9 @@
 Gem::Specification.new do |spec|
   spec.name          = "jekyll-theme-herbarium"
   spec.version       = "0.1.0"
-  spec.authors       = ["Justus"]
+  spec.authors       = ["Heylena"]
   spec.summary       = "A quiet Jekyll theme for writing, with botanical plates."
-  spec.homepage      = "https://github.com/YOUR-USERNAME/jekyll-theme-herbarium"
+  spec.homepage      = "https://github.com/heylena/jekyll-theme-herbarium"
   spec.license       = "MIT"
 
   spec.files = Dir.glob("{_layouts,_includes,assets}/**/*", File::FNM_DOTMATCH)

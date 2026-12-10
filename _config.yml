@@ -60,12 +60,12 @@ herbarium:
   words_per_minute: 220
   footer_text: >-
     Written and drawn by hand, slowly.
-    The rest of the garden grows at [ju5tu5.nl](https://ju5tu5.nl).
+    The rest of the garden grows at [heylena.nl](https://heylena.nl).
   footer_links:
     - title: RSS feed
       url: /feed.xml
     - title: Contact
-      url: mailto:YOU@EXAMPLE.COM
+      url: mailto: helenazwaan@gmail.com
 
 exclude:
   - README.md
