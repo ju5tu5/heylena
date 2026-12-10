@@ -2,8 +2,7 @@
 title: Plates
 permalink: /plates/
 eyebrow: Drawings
-intro: The drawings that open each essay. Add your own as SVG files in `_includes/plates/`, or as images.
----
+intro: A compilations of the drawings you find througout the website.
 
 <div class="plate-grid">
 {% include plate.html image="/assets/tulip.jpg" alt="Garden Tulip" number="I" latin="Tulipa gesneriana" common="Garden Tulip" %}
