@@ -5,6 +5,11 @@ eyebrow: Essays & field notes
 heading: Welcome to my digital garden.
 intro: Thoughts from a philosopher and horticulturalist
 recent: 4
+plate:
+  image: /assets/tulip.jpg
+  number: IV
+  latin: Tulipa gesneriana
+  common: Garden Tulip
 feature:
   eyebrow: From the garden
   heading: Every plate here is drawn by hand, from a plant that grew nearby.
