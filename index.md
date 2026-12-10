@@ -7,7 +7,7 @@ intro: Thoughts from a philosopher and horticulturalist
 recent: 4
 plate:
   image: /assets/tulip.jpg
-  number: IV
+  number: I
   latin: Tulipa gesneriana
   common: Garden Tulip
 feature:
@@ -21,8 +21,8 @@ feature:
     title: See all plates
     url: /plates/
   plate:
-    name: umbel
+    image: /assets/amaryllis-formosissima.jpg
     number: II
-    latin: Daucus carota
-    common: Wild carrot
+    latin: Amaryllis formosissima
+    common: Amaryllis
 ---
