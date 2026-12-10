@@ -61,7 +61,7 @@ herbarium:
     - title: RSS feed
       url: /feed.xml
     - title: Contact
-      url: mailto: helenazwaan@gmail.com
+      url: mailto:helenazwaan@gmail.com
 
 exclude:
   - README.md
