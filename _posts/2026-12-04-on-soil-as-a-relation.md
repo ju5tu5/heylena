@@ -3,11 +3,6 @@ title: On soil as a relation, not a resource
 description: What changes when we stop asking what soil yields and start asking what it is owed.
 kind: Fieldnote
 tags: [Soil, Care]
-plate:
-  name: plantain
-  number: III
-  latin: Plantago lanceolata
-  common: Ribwort plantain, with roots
 ---
 
 In the glasshouse, soil arrives on pallets. It comes in bags with numbers on them, a ratio of nitrogen to phosphorus to potassium, a promise about what it will do. It is treated as a medium: something to hold the plant upright and pass along what we pour into it. For most of the year that is how I handle it too.
