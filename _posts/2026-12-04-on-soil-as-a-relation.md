@@ -1,7 +1,7 @@
 ---
 title: On soil as a relation, not a resource
 description: What changes when we stop asking what soil yields and start asking what it is owed.
-kind: Essay
+kind: Fieldnote
 tags: [Soil, Care]
 plate:
   name: plantain
