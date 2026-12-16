@@ -3,7 +3,8 @@ layout: home
 title: Home
 eyebrow: Essays & field notes
 heading: Welcome to my digital garden.
-intro: Thoughts from a philosopher and horticulturalist, lets remember that the political, economic and cultural systems that sustain domination depend in the end on our participation and are subject to our influence.
+intro: Thoughts from a philosopher and horticulturalist
+Lets remember that the political, economic and cultural systems that sustain domination depend in the end on our participation and are subject to our influence.
 recent: 4
 plate:
   image: /assets/tulip.jpg
